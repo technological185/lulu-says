@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="game">
+      <div id="hud">
+        <div id="hearts" aria-label="Lives"></div>
+        <button id="restartButton" class="hidden">Quit</button>
+      </div>
+      <div id="leaderboard" class="lb hidden">
+            <div class="lbTitle">Leaderboard</div>
+            <div id="lbSelected" class="lbSub">Select a difficulty</div>
+            <div id="lbRows"></div>
+          </div>
+          <div id = "buttons" class = "hidden">
+            <div><button id="restartbtn" class="hidden">Restart</button></div>
+            <br>
+            <div><button id="quitbtn" class="hidden">Quit</button></div>
+            </div>
+      <div class="game-section">
+        
+        <div id="container">
+          <div class="yellow">
+            <button type="button" id="easy" class="button difficulty hidden">
+              🐌
+            </button>
+          </div>
+
+          <div class="blue">
+            <button type="button" id="medium" class="button difficulty hidden">
+              🐇
+            </button>
+          </div>
+
+          <div class="green">
+            <button type="button" id="hard" class="button difficulty hidden">
+              🦌
+            </button>
+          </div>
+
+          <div class="red">
+            <button type="button" id="extreme" class="button difficulty hidden">
+              🐆
+            </button>
+          </div>
+
+          <div class="circle">
+            <button type="button" id="start" class="button startbtns">
+              Start
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>
